@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T07:42:04",
+  "generated_at": "2026-12-25T19:20:22",
   "mode": "public_page_keyword_monitor",
   "company_count": 550,
   "crawled_count": 550,
-  "record_count": 1303,
+  "record_count": 1294,
   "failures": 184,
   "jobs": [
     {
@@ -342,11 +342,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "bb4e3458a505f4df",
+      "id": "d99cf9c94633dfb2",
       "company_id": "tech-jd-com",
       "company": "京东",
       "category": "科技企业",
-      "title": "选址开发经理",
+      "title": "测试开发岗",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "广州",
@@ -1736,7 +1736,7 @@
       "first_seen": "2026-06-04",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.venustech.com.cn', port=443): Read timed out. (read timeout=12)。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "自动抓取失败：non-html response。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "099570f129a099bd",
@@ -2345,7 +2345,7 @@
         "数据开发",
         "算法工程师"
       ],
-      "status": "27届实习转正",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://atoz.amazon/en-us/jobs/#atoz-app-root",
       "source_type": "official",
@@ -2374,7 +2374,7 @@
         "数据开发",
         "算法工程师"
       ],
-      "status": "27届实习转正",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://atoz.amazon/jobs/job-categories/facilities-maintenance-and-real-estate",
       "source_type": "official",
@@ -2403,7 +2403,7 @@
         "数据开发",
         "算法工程师"
       ],
-      "status": "27届实习转正",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://atoz.amazon/jobs/job-categories/information-technology-and-support-engineering",
       "source_type": "official",
@@ -2432,7 +2432,7 @@
         "数据开发",
         "算法工程师"
       ],
-      "status": "27届实习转正",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://atoz.amazon/jobs/job-categories/software-development",
       "source_type": "official",
@@ -2461,7 +2461,7 @@
         "数据开发",
         "算法工程师"
       ],
-      "status": "27届实习转正",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://atoz.amazon/jobs/teams/amazon-web-services/data-centers#jobs-search",
       "source_type": "official",
@@ -3501,11 +3501,11 @@
       "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
-      "id": "a2f7e1291bc50552",
+      "id": "aea6dbaae0542c81",
       "company_id": "tech-hp-com-hp",
       "company": "HP",
       "category": "科技企业",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "Sustainable Impact",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -3517,16 +3517,138 @@
         "算法工程师",
         "后端开发"
       ],
-      "status": "抓取失败",
+      "status": "27届实习转正",
       "deadline": "",
-      "url": "https://jobs.hp.com/",
+      "url": "https://www.hp.com/us-en/hp-information/sustainable-impact.html",
       "source_type": "official",
-      "matched_keywords": [],
+      "matched_keywords": [
+        "AI"
+      ],
       "match_score": 99,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：403 Client Error: Forbidden for url: https://jobs.hp.com/。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "d8835b547fe11ca9",
+      "company_id": "tech-hp-com-hp",
+      "company": "HP",
+      "category": "科技企业",
+      "title": "Join Talent Community",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "上海",
+        "深圳",
+        "北京"
+      ],
+      "roles": [
+        "机器学习工程师",
+        "算法工程师",
+        "后端开发"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://apply.hp.com/careers/join?domain=hp.com",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "73fb9ad840eb0d77",
+      "company_id": "tech-hp-com-hp",
+      "company": "HP",
+      "category": "科技企业",
+      "title": "Data & Information Technology",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "上海",
+        "深圳",
+        "北京"
+      ],
+      "roles": [
+        "机器学习工程师",
+        "算法工程师",
+        "后端开发"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://apply.hp.com/careers?start=0&pid=23539539&sort_by=timestamp&filter_job_category=data+%26+information+technology",
+      "source_type": "official",
+      "matched_keywords": [
+        "Data"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "321698c262f4468a",
+      "company_id": "tech-hp-com-hp",
+      "company": "HP",
+      "category": "科技企业",
+      "title": "Engineering",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "上海",
+        "深圳",
+        "北京"
+      ],
+      "roles": [
+        "机器学习工程师",
+        "算法工程师",
+        "后端开发"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://apply.hp.com/careers?start=0&pid=37796264&sort_by=timestamp&filter_job_category=engineering",
+      "source_type": "official",
+      "matched_keywords": [
+        "Engineer"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "d5f3b759dec86ec0",
+      "company_id": "tech-hp-com-hp",
+      "company": "HP",
+      "category": "科技企业",
+      "title": "Engineering Services",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "上海",
+        "深圳",
+        "北京"
+      ],
+      "roles": [
+        "机器学习工程师",
+        "算法工程师",
+        "后端开发"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://apply.hp.com/careers?start=0&pid=30839277&sort_by=timestamp&filter_job_category=engineering+services",
+      "source_type": "official",
+      "matched_keywords": [
+        "Engineer"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
       "id": "501d552f32b2740c",
@@ -7098,11 +7220,11 @@
       "note": "自动抓取失败：412 Client Error: Precondition Failed for url: https://zhaopin.cnpc.com.cn/。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "5458e037db5d5ba5",
+      "id": "fc3a5919083c67c3",
       "company_id": "soe-sinopecgroup-com",
       "company": "中国石化",
       "category": "央国企",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "中国石化招聘网站",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "南京",
@@ -7114,7 +7236,7 @@
         "软件研发岗",
         "通信工程岗"
       ],
-      "status": "抓取失败",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://job.sinopec.com/",
       "source_type": "official",
@@ -7123,7 +7245,7 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='job.sinopec.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerif。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
       "id": "15fc2e535048e466",
@@ -7886,11 +8008,11 @@
       "note": "自动抓取失败：410 Client Error: Gone for url: https://www.faw.com.cn/fawcn/373694/index.html。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "9df86b7fe59eac59",
+      "id": "5928ae94dc554f30",
       "company_id": "soe-dfmc-com-cn",
       "company": "东风汽车集团",
       "category": "央国企",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "全域安全",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "广州",
@@ -7901,16 +8023,134 @@
         "数据治理岗",
         "软件研发岗"
       ],
-      "status": "抓取失败",
+      "status": "27届秋招预热",
       "deadline": "",
-      "url": "https://www.dfmc.com.cn/",
+      "url": "https://www.dfmc.com.cn/dfmc/kjcx/qyaq/index.html",
       "source_type": "official",
-      "matched_keywords": [],
-      "match_score": 90,
+      "matched_keywords": [
+        "安全"
+      ],
+      "match_score": 94,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.dfmc.com.cn', port=443): Read timed out. (read timeout=12)。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "24739cebe0692499",
+      "company_id": "soe-dfmc-com-cn",
+      "company": "东风汽车集团",
+      "category": "央国企",
+      "title": "采购招投标",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "广州",
+        "西安"
+      ],
+      "roles": [
+        "信息技术岗",
+        "数据治理岗",
+        "软件研发岗"
+      ],
+      "status": "27届秋招预热",
+      "deadline": "",
+      "url": "https://etp.dfmc.com.cn/?aisiteOutPageId=eb455fbf1f824ad9802d32d5ecafa201",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 94,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "bbe31219d93ab077",
+      "company_id": "soe-dfmc-com-cn",
+      "company": "东风汽车集团",
+      "category": "央国企",
+      "title": "公益基金会",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "广州",
+        "西安"
+      ],
+      "roles": [
+        "信息技术岗",
+        "数据治理岗",
+        "软件研发岗"
+      ],
+      "status": "27届秋招预热",
+      "deadline": "",
+      "url": "https://dfbf.dfmc.com.cn/?aisiteOutPageId=225bbd2d20e4428885dff309f2abbfac",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 94,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "36e80c2367fd6fbc",
+      "company_id": "soe-dfmc-com-cn",
+      "company": "东风汽车集团",
+      "category": "央国企",
+      "title": "官网招聘相关入口",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "广州",
+        "西安"
+      ],
+      "roles": [
+        "信息技术岗",
+        "数据治理岗",
+        "软件研发岗"
+      ],
+      "status": "27届秋招预热",
+      "deadline": "",
+      "url": "https://www.yipai.com.cn/m8",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 94,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "c1b11c774bd30a37",
+      "company_id": "soe-dfmc-com-cn",
+      "company": "东风汽车集团",
+      "category": "央国企",
+      "title": "人才招聘 东风汽车集团人才招聘平台，汇聚校招、社招、海外引才及各子公司岗位，聚焦新能源、智能网联等核心领域广纳贤才，助力集团绿色智能转型，为求职者提供一站式岗位",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "广州",
+        "西安"
+      ],
+      "roles": [
+        "信息技术岗",
+        "数据治理岗",
+        "软件研发岗"
+      ],
+      "status": "27届秋招预热",
+      "deadline": "",
+      "url": "https://app.mokahr.com/social-recruitment/dfmc/168368#/",
+      "source_type": "official",
+      "matched_keywords": [
+        "校招"
+      ],
+      "match_score": 94,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
       "id": "818d15918c284b71",
@@ -8517,7 +8757,7 @@
         "信息技术岗",
         "通信工程岗"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.sinochem.com/sinochem/cxfz/fz44/A031006004Gone1.html",
       "source_type": "official",
@@ -8546,7 +8786,7 @@
         "信息技术岗",
         "通信工程岗"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.sinochem.com/sinochem/guwm/qygk/jj/A031002001001Gone1.html",
       "source_type": "official",
@@ -8555,35 +8795,6 @@
       ],
       "match_score": 94,
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "ea97b572a872fab1",
-      "company_id": "soe-sinochem-com",
-      "company": "中国中化",
-      "category": "央国企",
-      "title": "中国中化召开党建工作座谈会暨2027年党建会议",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "福州",
-        "西安"
-      ],
-      "roles": [
-        "数据治理岗",
-        "信息技术岗",
-        "通信工程岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.sinochem.com/sinochem/xwzx/zxdt/gsyw/2026/12/I1580170383519121408.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "2027"
-      ],
-      "match_score": 94,
-      "first_seen": "2026-12-11",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -8604,7 +8815,7 @@
         "信息技术岗",
         "通信工程岗"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "http://www.sasac.gov.cn/n2588025/n2643314/c36004189/content.html",
       "source_type": "official",
@@ -8633,7 +8844,7 @@
         "信息技术岗",
         "通信工程岗"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://email.sinochem.com/",
       "source_type": "official",
@@ -8642,6 +8853,35 @@
       ],
       "match_score": 94,
       "first_seen": "2026-12-10",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "2c761274658ca7ad",
+      "company_id": "soe-sinochem-com",
+      "company": "中国中化",
+      "category": "央国企",
+      "title": "在线办公",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "福州",
+        "西安"
+      ],
+      "roles": [
+        "数据治理岗",
+        "信息技术岗",
+        "通信工程岗"
+      ],
+      "status": "待官网确认",
+      "deadline": "",
+      "url": "http://email.sinochem.com",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 94,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -9138,6 +9378,36 @@
       ],
       "match_score": 99,
       "first_seen": "2026-11-22",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "b09a7893c76190d0",
+      "company_id": "soe-ctg-cn",
+      "company": "中国旅游集团",
+      "category": "央国企",
+      "title": "第二届大学生文旅科技创新大赛在深举办 为助力文旅产业创新升级，推动科技创新和产业创新相融合，12月23日，由集团主办、中旅数科承办的2026年“智游中国·科创未",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "北京",
+        "厦门",
+        "福州"
+      ],
+      "roles": [
+        "管培生",
+        "通信工程岗",
+        "软件研发岗"
+      ],
+      "status": "27届校招开放中",
+      "deadline": "",
+      "url": "https://www.ctg.cn/article/20253",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -9663,36 +9933,6 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "7c747ac3b0be7196",
-      "company_id": "soe-cctgroup-com-cn",
-      "company": "中国诚通",
-      "category": "央国企",
-      "title": "关于中国诚通2025年拟接收应届毕业生公示的公告",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "北京",
-        "武汉",
-        "福州"
-      ],
-      "roles": [
-        "网络安全岗",
-        "管培生",
-        "信息技术岗"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.cctgroup.com.cn/cctgroup/2025-09/15/article_2025091516381397431.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "毕业生"
-      ],
-      "match_score": 99,
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
       "id": "7b369b5cae268b4e",
       "company_id": "soe-cctgroup-com-cn",
       "company": "中国诚通",
@@ -9753,6 +9993,36 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
+      "id": "30538ffeb066d12a",
+      "company_id": "soe-cctgroup-com-cn",
+      "company": "中国诚通",
+      "category": "央国企",
+      "title": "财联社 | 中国诚通“十五五”拟新增基金投资1500亿元 超八成投向科技创新",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "北京",
+        "武汉",
+        "福州"
+      ],
+      "roles": [
+        "网络安全岗",
+        "管培生",
+        "信息技术岗"
+      ],
+      "status": "待官网确认",
+      "deadline": "",
+      "url": "https://api3.cls.cn/share/article/2530683?os=ios&sv=8.8.5&app=cailianpress",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 99,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
       "id": "7a33a4bfaf59cdc2",
       "company_id": "soe-chinacoal-com",
       "company": "中国中煤能源集团",
@@ -9778,36 +10048,6 @@
       ],
       "match_score": 92,
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "65f96043fde943f1",
-      "company_id": "soe-chinacoal-com",
-      "company": "中国中煤能源集团",
-      "category": "央国企",
-      "title": "中国中煤所属资源发展集团1项目获中国安全生产协会科技进步奖一等奖",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "深圳",
-        "广州",
-        "厦门"
-      ],
-      "roles": [
-        "管培生",
-        "通信工程岗",
-        "数字化管理岗"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.chinacoal.com/col/col34/art/2026/art_e5058e8eb132406e8eaeb80e48f0fb99.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "安全"
-      ],
-      "match_score": 92,
-      "first_seen": "2026-12-22",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -9928,14 +10168,14 @@
       "first_seen": "2026-06-04",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.ccteg.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTP。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "自动抓取失败：403 Client Error: Forbidden for url: https://www.ccteg.cn/。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "180e1e87deeed407",
+      "id": "8e99e7559e4e1391",
       "company_id": "soe-cam-com-cn",
       "company": "中国机械科学研究总院",
       "category": "央国企",
-      "title": "官网招聘相关入口",
+      "title": "系统维护中",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "深圳",
@@ -9948,142 +10188,16 @@
         "网络安全岗",
         "数据治理岗"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.cam.com.cn/dy/article/detail_445810.xml",
+      "url": "https://www.cam.com.cn/",
       "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 99,
+      "matched_keywords": [],
+      "match_score": 97,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "8c39221b596f6f35",
-      "company_id": "soe-cam-com-cn",
-      "company": "中国机械科学研究总院",
-      "category": "央国企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "深圳",
-        "福州",
-        "北京",
-        "南京"
-      ],
-      "roles": [
-        "管培生",
-        "网络安全岗",
-        "数据治理岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.cam.com.cn/?dy/article/detail_20261225/993689",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 99,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "1961ed1c7a58ef1e",
-      "company_id": "soe-cam-com-cn",
-      "company": "中国机械科学研究总院",
-      "category": "央国企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "深圳",
-        "福州",
-        "北京",
-        "南京"
-      ],
-      "roles": [
-        "管培生",
-        "网络安全岗",
-        "数据治理岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.cam.com.cn/dy/article/detailAA1a18y5.doc",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 99,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "8da8ffb5707d8824",
-      "company_id": "soe-cam-com-cn",
-      "company": "中国机械科学研究总院",
-      "category": "央国企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "深圳",
-        "福州",
-        "北京",
-        "南京"
-      ],
-      "roles": [
-        "管培生",
-        "网络安全岗",
-        "数据治理岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.cam.com.cn/dy/article/detail289285_257406.txt",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 99,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "4535827dab49f228",
-      "company_id": "soe-cam-com-cn",
-      "company": "中国机械科学研究总院",
-      "category": "央国企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "深圳",
-        "福州",
-        "北京",
-        "南京"
-      ],
-      "roles": [
-        "管培生",
-        "网络安全岗",
-        "数据治理岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.cam.com.cn//dy/article/detail20261225928944.shtml",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 99,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
       "id": "c356773853327064",
@@ -11448,11 +11562,11 @@
       "note": "自动抓取失败：521 Server Error:  for url: https://www.ccccltd.cn/。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "3cf501e77483bd6f",
+      "id": "63eba834d9e9d4ac",
       "company_id": "soe-cict-com",
       "company": "中国信息通信科技集团",
       "category": "央国企",
-      "title": "中国信科",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "广州",
@@ -11464,7 +11578,7 @@
         "软件研发岗",
         "通信工程岗"
       ],
-      "status": "待官网确认",
+      "status": "抓取失败",
       "deadline": "",
       "url": "https://www.cict.com/",
       "source_type": "official",
@@ -11473,7 +11587,7 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.cict.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTP。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "ced81707c5aafc87",
@@ -13025,7 +13139,7 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.crhc.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SS。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "7586bb341d5a83b7",
@@ -13407,11 +13521,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "b9aae55e17e367b9",
+      "id": "11a08a8b89acd38b",
       "company_id": "fmcg-unilever-com",
       "company": "联合利华",
       "category": "快消企业",
-      "title": "Digital Process Engineer Plaeng Yao, Thailand",
+      "title": "Responsable de Secteur Marseille GMS F/H – Unilever Food Rueil-Malmaison, France",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "北京",
@@ -13424,13 +13538,12 @@
       ],
       "status": "27届实习转正",
       "deadline": "",
-      "url": "https://careers.unilever.com/en/job/plaeng-yao/digital-process-engineer/34155/105036624400",
+      "url": "https://careers.unilever.com/en/job/rueil-malmaison/responsable-de-secteur-marseille-gms-f-h-unilever-food/34155/104589209040",
       "source_type": "official",
       "matched_keywords": [
-        "AI",
-        "Engineer"
+        "AI"
       ],
-      "match_score": 83,
+      "match_score": 79,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
@@ -14838,37 +14951,6 @@
       ],
       "match_score": 81,
       "first_seen": "2026-06-04",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "b659d92c766c43b3",
-      "company_id": "fmcg-ikea-com",
-      "company": "宜家",
-      "category": "快消企业",
-      "title": "Join IKEA Family today for free!",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "福州",
-        "泉州",
-        "上海",
-        "厦门"
-      ],
-      "roles": [
-        "数据分析",
-        "电商运营",
-        "品牌管理"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.ikea.com/us/en/profile/signup/family/?itm_campaign=Spend_and_get&itm_element=SkinnyBanner-Banner&itm_content=Join-Ikea-family",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 81,
-      "first_seen": "2026-12-24",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -17653,11 +17735,11 @@
       "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
-      "id": "a24fa63f54127565",
+      "id": "373ddf178a359e93",
       "company_id": "fmcg-haidilao-com",
       "company": "海底捞",
       "category": "快消企业",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "海底捞",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "北京",
@@ -17669,7 +17751,7 @@
         "消费者洞察",
         "数据分析"
       ],
-      "status": "抓取失败",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.haidilao.com/",
       "source_type": "official",
@@ -17678,7 +17760,7 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.haidilao.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
       "id": "37e913e0a8bfad42",
@@ -18109,7 +18191,7 @@
       "first_seen": "2026-06-04",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.genkiforest.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertV。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.genkiforest.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "baaa0536c44bf928",
@@ -18503,7 +18585,7 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "5a12a14f9553d7bd",
+      "id": "5cc1b2ca48bab34f",
       "company_id": "fmcg-carlsbergchina-com-cn",
       "company": "嘉士伯中国",
       "category": "快消企业",
@@ -18521,7 +18603,7 @@
       ],
       "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.carlsbergchina.com.cn/cdn-cgi/l/email-protection#1774787963767463626457747f787970667e79707065786267397479",
+      "url": "https://www.carlsbergchina.com.cn/cdn-cgi/l/email-protection#0f6c60617b6e6c7b7a7c4f6c676061687e666168687d607a7f216c61",
       "source_type": "official",
       "matched_keywords": [
         "AI"
@@ -18653,11 +18735,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "1c72ecb32cb242a4",
+      "id": "ae2f8de39826045e",
       "company_id": "fmcg-lzlj-com",
       "company": "泸州老窖",
       "category": "快消企业",
-      "title": "黑盖",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "厦门",
@@ -18668,112 +18750,23 @@
         "消费者洞察",
         "IT数字化"
       ],
-      "status": "待官网确认",
+      "status": "抓取失败",
       "deadline": "",
-      "url": "http://www.lzlj.com/brand/heigai/",
+      "url": "https://www.lzlj.com/",
       "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 85,
-      "first_seen": "2026-12-24",
+      "matched_keywords": [],
+      "match_score": 81,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.lzlj.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTT。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "2e495e4da87eb440",
-      "company_id": "fmcg-lzlj-com",
-      "company": "泸州老窖",
-      "category": "快消企业",
-      "title": "财务数据",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海"
-      ],
-      "roles": [
-        "品牌管理",
-        "消费者洞察",
-        "IT数字化"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://000568.iryi.com/#/investment",
-      "source_type": "official",
-      "matched_keywords": [
-        "数据"
-      ],
-      "match_score": 85,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "1fa77126f12f84fb",
-      "company_id": "fmcg-lzlj-com",
-      "company": "泸州老窖",
-      "category": "快消企业",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海"
-      ],
-      "roles": [
-        "品牌管理",
-        "消费者洞察",
-        "IT数字化"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.lzlj.com/brand/heigai/3795.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 85,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "52d1d778257f4d81",
-      "company_id": "fmcg-lzlj-com",
-      "company": "泸州老窖",
-      "category": "快消企业",
-      "title": "川南有机糯红高粱， 单宁含量适中， 吸水性强，易于糊化",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海"
-      ],
-      "roles": [
-        "品牌管理",
-        "消费者洞察",
-        "IT数字化"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.lzlj.com/culture/resource/grain/",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 85,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "450587c085a9b847",
+      "id": "736a125548c37ce2",
       "company_id": "fmcg-moutaichina-com",
       "company": "贵州茅台",
       "category": "快消企业",
-      "title": "入网口",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "厦门",
@@ -18786,16 +18779,16 @@
         "电商运营",
         "消费者洞察"
       ],
-      "status": "待官网确认",
+      "status": "抓取失败",
       "deadline": "",
       "url": "https://www.moutaichina.com/",
       "source_type": "official",
       "matched_keywords": [],
       "match_score": 81,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.moutaichina.com', port=443): Read timed out. (read timeout=12)。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "76f6847ef8a5548a",
@@ -18857,11 +18850,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "cc7b2c51afa580e2",
+      "id": "3e51b27dfd9c3777",
       "company_id": "fmcg-fenjiu-com-cn",
       "company": "山西汾酒",
       "category": "快消企业",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "汾酒邮箱",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "杭州",
@@ -18874,16 +18867,49 @@
         "管培生",
         "数据分析"
       ],
-      "status": "抓取失败",
+      "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.fenjiu.com.cn/",
+      "url": "https://mail.fenjiu.com.cn",
       "source_type": "official",
-      "matched_keywords": [],
-      "match_score": 89,
-      "first_seen": "2026-12-24",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 93,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.fenjiu.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "bec86834c8e5e71d",
+      "company_id": "fmcg-fenjiu-com-cn",
+      "company": "山西汾酒",
+      "category": "快消企业",
+      "title": "隐私安全",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "杭州",
+        "北京",
+        "深圳",
+        "上海"
+      ],
+      "roles": [
+        "品牌管理",
+        "管培生",
+        "数据分析"
+      ],
+      "status": "待官网确认",
+      "deadline": "",
+      "url": "https://www.fenjiu.com.cn/safety/index.html",
+      "source_type": "official",
+      "matched_keywords": [
+        "安全"
+      ],
+      "match_score": 93,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
       "id": "67db7459b71463ea",
@@ -19243,11 +19269,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "9342a297e771f5e6",
+      "id": "0ae89525ce43f6e0",
       "company_id": "fmcg-cnnice-com",
       "company": "纳爱斯",
       "category": "快消企业",
-      "title": "纳爱斯集团官网—引领绿色生活，开创“美丽·健康”生态产业",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "深圳",
@@ -19259,7 +19285,7 @@
         "品牌管理",
         "供应链"
       ],
-      "status": "待官网确认",
+      "status": "抓取失败",
       "deadline": "",
       "url": "https://www.cnnice.com/",
       "source_type": "official",
@@ -19268,7 +19294,7 @@
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.cnnice.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HT。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "6fa3c0f211f27f39",
@@ -19456,7 +19482,7 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "f3ed0e4dc7d08919",
+      "id": "7786dfd9965d0fe1",
       "company_id": "fmcg-popmart-com",
       "company": "泡泡玛特",
       "category": "快消企业",
@@ -19474,23 +19500,23 @@
       ],
       "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.popmart.com/us/collection/mega",
+      "url": "https://www.popmart.com/ca/collection/mega",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 79,
-      "first_seen": "2026-12-21",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "4da7f7f9a6041132",
+      "id": "633ed4ddae3524dc",
       "company_id": "fmcg-popmart-com",
       "company": "泡泡玛特",
       "category": "快消企业",
-      "title": "Naruto: Shippuden Series Battle Against Akatsuki Themed Figure $19.99",
+      "title": "Naruto: Shippuden Series Battle Against Akatsuki Themed Figure C$26.99",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -19504,23 +19530,23 @@
       ],
       "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.popmart.com/us/products/4196/naruto:-shippuden-series-battle-against-akatsuki-themed-figure",
+      "url": "https://www.popmart.com/ca/products/4473/naruto:-shippuden-series-battle-against-akatsuki-themed-figure",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 79,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "fbe27713e17e8312",
+      "id": "3abf321afb7a37c3",
       "company_id": "fmcg-popmart-com",
       "company": "泡泡玛特",
       "category": "快消企业",
-      "title": "Haikyu!! Off-Court Vibes Series Figures $18.99",
+      "title": "Haikyu!! Off-Court Vibes Series Figures C$25.99",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -19534,19 +19560,49 @@
       ],
       "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.popmart.com/us/products/6287/haikyu!!-off-court-vibes-series-figures",
+      "url": "https://www.popmart.com/ca/products/7742/haikyu!!-off-court-vibes-series-figures",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 79,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "fecda7bf02ab5d19",
+      "id": "78b03968ecc47d4d",
+      "company_id": "fmcg-popmart-com",
+      "company": "泡泡玛特",
+      "category": "快消企业",
+      "title": "SpongeBob SquarePants Daily Quirks Series Figures C$21.99",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "上海",
+        "泉州",
+        "成都"
+      ],
+      "roles": [
+        "电商运营",
+        "品牌管理",
+        "供应链"
+      ],
+      "status": "待官网确认",
+      "deadline": "",
+      "url": "https://www.popmart.com/ca/products/3479/spongebob-squarepants-daily-quirks-series-figures",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 79,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "7e541fae75e964b3",
       "company_id": "fmcg-popmart-com",
       "company": "泡泡玛特",
       "category": "快消企业",
@@ -19564,13 +19620,13 @@
       ],
       "status": "待官网确认",
       "deadline": "",
-      "url": "https://www.popmart.com/us/help/order_failure_guide",
+      "url": "https://www.popmart.com/ca/help/order_failure_guide",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 79,
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -21221,11 +21277,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "a021bd2229132eb3",
+      "id": "732aea57982d4e77",
       "company_id": "foreign-aon-com",
       "company": "怡安",
       "category": "外企",
-      "title": "Claims Management",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "北京",
@@ -21238,142 +21294,16 @@
         "IT Analyst",
         "R&D Graduate"
       ],
-      "status": "27届实习转正",
+      "status": "抓取失败",
       "deadline": "",
-      "url": "https://www.aon.com/en/capabilities/claims-management",
+      "url": "https://www.aon.com/careers/",
       "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 90,
-      "first_seen": "2026-12-18",
+      "matched_keywords": [],
+      "match_score": 86,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "ff54e9798dfc89d0",
-      "company_id": "foreign-aon-com",
-      "company": "怡安",
-      "category": "外企",
-      "title": "Retail and Consumer Goods",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "北京",
-        "广州",
-        "上海",
-        "苏州"
-      ],
-      "roles": [
-        "Consulting Analyst",
-        "IT Analyst",
-        "R&D Graduate"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.aon.com/en/industries/retail-and-consumer-goods",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 90,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "fb513a3aa8f13f87",
-      "company_id": "foreign-aon-com",
-      "company": "怡安",
-      "category": "外企",
-      "title": "Sports and Entertainment",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "北京",
-        "广州",
-        "上海",
-        "苏州"
-      ],
-      "roles": [
-        "Consulting Analyst",
-        "IT Analyst",
-        "R&D Graduate"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.aon.com/en/industries/sports-and-entertainment",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 90,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "c471bf304b928ab4",
-      "company_id": "foreign-aon-com",
-      "company": "怡安",
-      "category": "外企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "北京",
-        "广州",
-        "上海",
-        "苏州"
-      ],
-      "roles": [
-        "Consulting Analyst",
-        "IT Analyst",
-        "R&D Graduate"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.aon.com/en/events/aon-insights-series-asia/how-the-c-suite-embraces-uncertainty?collection=468f3165-06cf-4acf-bbe3-85d67cb16e21&parentUrl=/en/about/careers#aon-automated-collection-carousel-item-{657D4D20-9584-44EA-BF28-6B88A0B5000A}",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 90,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "270083a8ef227532",
-      "company_id": "foreign-aon-com",
-      "company": "怡安",
-      "category": "外企",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "北京",
-        "广州",
-        "上海",
-        "苏州"
-      ],
-      "roles": [
-        "Consulting Analyst",
-        "IT Analyst",
-        "R&D Graduate"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.aon.com/en/events/aon-insights-series-asia/building-sustainable-future-in-emerging-markets?collection=468f3165-06cf-4acf-bbe3-85d67cb16e21&parentUrl=/en/about/careers#aon-automated-collection-carousel-item-{74AB49C3-9DC4-482E-9408-B3B9337E61B7}",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 90,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+      "note": "自动抓取失败：403 Client Error: Forbidden for url: https://www.aon.com/careers。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "e0802844d10fa8ff",
@@ -25610,11 +25540,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "bb391e3e8320df20",
+      "id": "ed3cf47b3d6743ed",
       "company_id": "foreign-ford-com",
       "company": "福特",
       "category": "外企",
-      "title": "Site STA",
+      "title": "DES Project Manager",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "海外",
@@ -25628,13 +25558,13 @@
       ],
       "status": "27届秋招预热",
       "deadline": "",
-      "url": "https://www.careers.ford.com/en/job/chennai/site-sta/48560/104755412064",
+      "url": "https://www.careers.ford.com/en/job/chennai/des-project-manager/48560/105049165904",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 94,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -26570,7 +26500,97 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "dac51abb9c1898f7",
+      "id": "5a5a59d26ae68a34",
+      "company_id": "foreign-maersk-com",
+      "company": "马士基",
+      "category": "外企",
+      "title": "LinkedIn",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "海外",
+        "成都",
+        "杭州"
+      ],
+      "roles": [
+        "Business Analyst",
+        "Data Analyst",
+        "Consulting Analyst"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fwww.maersk.com%2fcareers%3futm_source%3dlinkedIn%2b%26utm_medium%3dLinkedin%2b%26utm_campaign%3dsocial%2bmedia%2b%26utm_content%3dsocial%2bmedia%2b",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 83,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "daa9a51470847afc",
+      "company_id": "foreign-maersk-com",
+      "company": "马士基",
+      "category": "外企",
+      "title": "Facebook",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "海外",
+        "成都",
+        "杭州"
+      ],
+      "roles": [
+        "Business Analyst",
+        "Data Analyst",
+        "Consulting Analyst"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fwww.maersk.com%2fcareers%3futm_source%3dlinkedIn%2b%26utm_medium%3dLinkedin%2b%26utm_campaign%3dsocial%2bmedia%2b%26utm_content%3dsocial%2bmedia%2b",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 83,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "6d64b61859489c74",
+      "company_id": "foreign-maersk-com",
+      "company": "马士基",
+      "category": "外企",
+      "title": "X.com",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "海外",
+        "成都",
+        "杭州"
+      ],
+      "roles": [
+        "Business Analyst",
+        "Data Analyst",
+        "Consulting Analyst"
+      ],
+      "status": "27届实习转正",
+      "deadline": "",
+      "url": "https://x.com/intent/post?text=Careers%0a&url=https%3a%2f%2fwww.maersk.com%2fcareers%3futm_source%3dlinkedIn%2b%26utm_medium%3dLinkedin%2b%26utm_campaign%3dsocial%2bmedia%2b%26utm_content%3dsocial%2bmedia%2b",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 83,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
+      "id": "b795389142fa44c1",
       "company_id": "foreign-maersk-com",
       "company": "马士基",
       "category": "外企",
@@ -26588,13 +26608,13 @@
       ],
       "status": "27届实习转正",
       "deadline": "",
-      "url": "mailto:?subject=Shared%20from%20Maersk&body=https%3a%2f%2fwww.maersk.com%2fcareers",
+      "url": "mailto:?subject=Shared%20from%20Maersk&body=https%3a%2f%2fwww.maersk.com%2fcareers%3futm_source%3dlinkedIn%2b%26utm_medium%3dLinkedin%2b%26utm_campaign%3dsocial%2bmedia%2b%26utm_content%3dsocial%2bmedia%2b",
       "source_type": "official",
       "matched_keywords": [
         "AI"
       ],
       "match_score": 83,
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -26619,96 +26639,6 @@
       "status": "27届实习转正",
       "deadline": "",
       "url": "https://www.maersk.com/careers/recruitment-process/preparing-for-interviews",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 83,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "23e0163125f84184",
-      "company_id": "foreign-maersk-com",
-      "company": "马士基",
-      "category": "外企",
-      "title": "Professionals From customer experience to finance, HR to procurement — our profe",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "海外",
-        "成都",
-        "杭州"
-      ],
-      "roles": [
-        "Business Analyst",
-        "Data Analyst",
-        "Consulting Analyst"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.maersk.com/careers/our-teams/our-departments",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 83,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "1cb6189102b59bc3",
-      "company_id": "foreign-maersk-com",
-      "company": "马士基",
-      "category": "外企",
-      "title": "Warehouse and transportation Our teams keep global supply chains moving — receiv",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "海外",
-        "成都",
-        "杭州"
-      ],
-      "roles": [
-        "Business Analyst",
-        "Data Analyst",
-        "Consulting Analyst"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.maersk.com/careers/our-teams/warehouse-and-transportation",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 83,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "f7156aaac3f5ebab",
-      "company_id": "foreign-maersk-com",
-      "company": "马士基",
-      "category": "外企",
-      "title": "Seafarers Whether you're starting as a cadet or joining as experienced crew, we’",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "海外",
-        "成都",
-        "杭州"
-      ],
-      "roles": [
-        "Business Analyst",
-        "Data Analyst",
-        "Consulting Analyst"
-      ],
-      "status": "27届实习转正",
-      "deadline": "",
-      "url": "https://www.maersk.com/careers/our-teams/seafarers",
       "source_type": "official",
       "matched_keywords": [
         "AI"
@@ -29175,11 +29105,11 @@
       "note": "自动抓取失败：HTTPSConnectionPool(host='job.icbc.com.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, 。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "18f057bbbf81081f",
+      "id": "11e7640a1b38776d",
       "company_id": "finance-ccb-com",
       "company": "中国建设银行",
       "category": "金融机构",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "官网招聘入口监控",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "福州",
@@ -29191,16 +29121,16 @@
         "软件开发岗",
         "投研助理"
       ],
-      "status": "抓取失败",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://job.ccb.com/",
       "source_type": "official",
       "matched_keywords": [],
       "match_score": 94,
-      "first_seen": "2026-12-21",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='job.ccb.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SS。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
       "id": "c723510204bcc69a",
@@ -32047,7 +31977,7 @@
         "投研助理",
         "风险管理"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.fullgoal.com.cn/mainEn/AboutUs/index.html",
       "source_type": "official",
@@ -32076,7 +32006,7 @@
         "投研助理",
         "风险管理"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.fullgoal.com.cn/main/home/index.html",
       "source_type": "official",
@@ -32105,7 +32035,7 @@
         "投研助理",
         "风险管理"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.fullgoal.com.cn/main/OtherService/Search/index.html",
       "source_type": "official",
@@ -32134,7 +32064,7 @@
         "投研助理",
         "风险管理"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.fullgoal.com.cn/main/fund/index.html",
       "source_type": "official",
@@ -32163,7 +32093,7 @@
         "投研助理",
         "风险管理"
       ],
-      "status": "27届校招开放中",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.fullgoal.com.cn/main/InforDisclosure/Notice/index.html",
       "source_type": "official",
@@ -32177,11 +32107,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "eb844a4039e84b67",
+      "id": "bac62253f509f63b",
       "company_id": "finance-cmfchina-com",
       "company": "招商基金",
       "category": "金融机构",
-      "title": "招商中证红利ETF联接A 高股息、低估值 股票型 中高风险 近一年涨跌 5.55%",
+      "title": "招商中证红利ETF联接A 高股息、低估值 股票型 中高风险 近一年涨跌 5.67%",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -32201,17 +32131,17 @@
         "AI"
       ],
       "match_score": 96,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "35d35191740c316c",
+      "id": "4b9acd73dfc5386a",
       "company_id": "finance-cmfchina-com",
       "company": "招商基金",
       "category": "金融机构",
-      "title": "招商纳斯达克100ETF发起式联接（QDII）A 一基打包全球科技龙头股 股票型 中高风险 近一年涨跌 4.19%",
+      "title": "招商纳斯达克100ETF发起式联接（QDII）A 一基打包全球科技龙头股 股票型 中高风险 近一年涨跌 4.43%",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -32231,17 +32161,17 @@
         "AI"
       ],
       "match_score": 96,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "86017d254f0233d2",
+      "id": "6af11aeeff1289db",
       "company_id": "finance-cmfchina-com",
       "company": "招商基金",
       "category": "金融机构",
-      "title": "招商中证科创创业50ETF联接A 追踪中国50家科技先锋 股票型 中高风险 近一年涨跌 -23.35%",
+      "title": "招商中证科创创业50ETF联接A 追踪中国50家科技先锋 股票型 中高风险 近一年涨跌 -24.90%",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -32261,17 +32191,17 @@
         "AI"
       ],
       "match_score": 96,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "c0c8401c5b08be99",
+      "id": "4da385d1e3f65c26",
       "company_id": "finance-cmfchina-com",
       "company": "招商基金",
       "category": "金融机构",
-      "title": "招商中证机器人ETF发起联接A 一基捕捉“机器人+”赛道机遇 股票型 中高风险 近一年涨跌 -1.71%",
+      "title": "招商中证机器人ETF发起联接A 一基捕捉“机器人+”赛道机遇 股票型 中高风险 近一年涨跌 -6.66%",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -32291,17 +32221,17 @@
         "AI"
       ],
       "match_score": 96,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "737e64402045d81c",
+      "id": "665583ef980e58a8",
       "company_id": "finance-cmfchina-com",
       "company": "招商基金",
       "category": "金融机构",
-      "title": "招商中证全指软件ETF",
+      "title": "招商均衡致远混合型证券投资基金基金合同及招募说明书提示性公告 2026-12-25",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "上海",
@@ -32315,13 +32245,13 @@
       ],
       "status": "27届校招开放中",
       "deadline": "",
-      "url": "javascript:void(0);",
+      "url": "https://www.cmfchina.com/web/fundnoticedetail/228223/index.html",
       "source_type": "official",
       "matched_keywords": [
-        "软件"
+        "AI"
       ],
       "match_score": 96,
-      "first_seen": "2026-12-24",
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
@@ -32503,11 +32433,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "a141ed56076304fa",
+      "id": "282060e2fa8b8f6e",
       "company_id": "finance-xqfunds-com",
       "company": "兴证全球基金",
       "category": "金融机构",
-      "title": "在线客服",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "厦门",
@@ -32520,111 +32450,16 @@
         "软件开发岗",
         "数据分析岗"
       ],
-      "status": "27届校招开放中",
+      "status": "抓取失败",
       "deadline": "",
-      "url": "https://www.xqfunds.com/live800/chatClient/chatbox.jsp?companyID=9107&configID=4&domainId=3&prplType=Web&enterurl=WWW",
+      "url": "https://www.xqfunds.com/",
       "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 95,
-      "first_seen": "2026-12-24",
+      "matched_keywords": [],
+      "match_score": 91,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "f627fc0c3623fdb2",
-      "company_id": "finance-xqfunds-com",
-      "company": "兴证全球基金",
-      "category": "金融机构",
-      "title": "关于旗下所有采取后端收费模式的基金份额暂停通过网上直销系统办理部分业务的公告",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海",
-        "福州",
-        "深圳"
-      ],
-      "roles": [
-        "金融科技岗",
-        "软件开发岗",
-        "数据分析岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://www.xqfunds.com/xzqq/contents/2021/11/26-101AA2CF7BA34912BE335E4205AB4254.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "后端"
-      ],
-      "match_score": 95,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "b2cefce1e6e0d956",
-      "company_id": "finance-xqfunds-com",
-      "company": "兴证全球基金",
-      "category": "金融机构",
-      "title": "2026金融发展大会｜圆桌:业界热议AI时代下的资产管理 2026-12-10",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海",
-        "福州",
-        "深圳"
-      ],
-      "roles": [
-        "金融科技岗",
-        "软件开发岗",
-        "数据分析岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34668976?from=QRCODE",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 95,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "605f9c8c329bb0ae",
-      "company_id": "finance-xqfunds-com",
-      "company": "兴证全球基金",
-      "category": "金融机构",
-      "title": "高股息还是科技股？乔迁谈2027年投资机遇 2026-12-17",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "厦门",
-        "上海",
-        "福州",
-        "深圳"
-      ],
-      "roles": [
-        "金融科技岗",
-        "软件开发岗",
-        "数据分析岗"
-      ],
-      "status": "27届校招开放中",
-      "deadline": "",
-      "url": "https://mp.weixin.qq.com/s/D_5i7eumoXopA4A5nm0gRw",
-      "source_type": "official",
-      "matched_keywords": [
-        "2027"
-      ],
-      "match_score": 95,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.xqfunds.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "e91d57a3601a165d",
@@ -34501,11 +34336,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "913af57137a87473",
+      "id": "cfbe0cd19fb4edba",
       "company_id": "finance-vanguard-com-vanguard",
       "company": "Vanguard",
       "category": "金融机构",
-      "title": "Browse all jobs (342 available)",
+      "title": "Browse all jobs (339 available)",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "福州",
@@ -35952,11 +35787,11 @@
       "note": "自动抓取失败：HTTPSConnectionPool(host='www.dali-group.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
-      "id": "4adf4e9d50af8731",
+      "id": "172f984c765a5c40",
       "company_id": "fujian-lkcoffee-com",
       "company": "瑞幸咖啡",
       "category": "福建本地",
-      "title": "官网入口暂时无法自动抓取",
+      "title": "瑞幸咖啡",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "福州",
@@ -35968,16 +35803,18 @@
         "数字化岗",
         "数据分析"
       ],
-      "status": "抓取失败",
+      "status": "待官网确认",
       "deadline": "",
       "url": "https://www.lkcoffee.com/",
       "source_type": "official",
-      "matched_keywords": [],
-      "match_score": 88,
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 92,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "自动抓取失败：HTTPSConnectionPool(host='www.lkcoffee.com', port=443): Read timed out. (read timeout=12)。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
+      "note": "官网公开页面正文匹配到校招/实习相关关键词。"
     },
     {
       "id": "5e99e8699de6b0b7",
@@ -36700,11 +36537,11 @@
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
     },
     {
-      "id": "f0db3cda365080a6",
+      "id": "1882bedccbda4b6d",
       "company_id": "fujian-yealink-com",
       "company": "亿联网络",
       "category": "福建本地",
-      "title": "智慧会议室 NEW HOT",
+      "title": "官网入口暂时无法自动抓取",
       "recruit_type": "2027届校招/实习监控",
       "city": [
         "泉州",
@@ -36716,138 +36553,16 @@
         "供应链",
         "研发工程师"
       ],
-      "status": "待官网确认",
+      "status": "抓取失败",
       "deadline": "",
-      "url": "https://www.yealink.com.cn/solution-detail/smart-rooms",
+      "url": "https://www.yealink.com.cn/",
       "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 93,
+      "matched_keywords": [],
+      "match_score": 89,
       "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "c8193a9750fd4533",
-      "company_id": "fujian-yealink-com",
-      "company": "亿联网络",
-      "category": "福建本地",
-      "title": "音视频旗舰款 NEW HOT",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "泉州",
-        "三明",
-        "龙岩"
-      ],
-      "roles": [
-        "数字化岗",
-        "供应链",
-        "研发工程师"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.yealink.com.cn/product-detail/meetingboard-pro",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 93,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "dae949460c53c7dd",
-      "company_id": "fujian-yealink-com",
-      "company": "亿联网络",
-      "category": "福建本地",
-      "title": "音视频款",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "泉州",
-        "三明",
-        "龙岩"
-      ],
-      "roles": [
-        "数字化岗",
-        "供应链",
-        "研发工程师"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.yealink.com.cn/product-detail/meetingboard-c",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 93,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "7a28eb9822926a37",
-      "company_id": "fujian-yealink-com",
-      "company": "亿联网络",
-      "category": "福建本地",
-      "title": "AI投屏盒子",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "泉州",
-        "三明",
-        "龙岩"
-      ],
-      "roles": [
-        "数字化岗",
-        "供应链",
-        "研发工程师"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.yealink.com.cn/product-list/Intelligent-room-devices?filter=wireless-presentation",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 93,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "d904d5d2f0d68535",
-      "company_id": "fujian-yealink-com",
-      "company": "亿联网络",
-      "category": "福建本地",
-      "title": "智能控制套件",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "泉州",
-        "三明",
-        "龙岩"
-      ],
-      "roles": [
-        "数字化岗",
-        "供应链",
-        "研发工程师"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.yealink.com.cn/product-list/Intelligent-room-devices?filter=aiot",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 93,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+      "note": "自动抓取失败：HTTPSConnectionPool(host='www.yealink.com.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro。可能是JS动态加载、证书、访问限制或临时网络问题，请人工打开官网确认。"
     },
     {
       "id": "c45c1c9e24221a4c",
@@ -38281,6 +37996,36 @@
       "note": "未在公开页面正文中匹配到明显27届/校招关键词；保留官方入口供人工核对。"
     },
     {
+      "id": "22bfb956a8ed4634",
+      "company_id": "fujian-faratronic-com",
+      "company": "法拉电子",
+      "category": "福建本地",
+      "title": "官网招聘相关入口",
+      "recruit_type": "2027届校招/实习监控",
+      "city": [
+        "漳州",
+        "福州",
+        "宁德"
+      ],
+      "roles": [
+        "数字化岗",
+        "数据分析",
+        "AI/算法"
+      ],
+      "status": "待官网确认",
+      "deadline": "",
+      "url": "https://www.faratronic.com/news_detail/35.html",
+      "source_type": "official",
+      "matched_keywords": [
+        "AI"
+      ],
+      "match_score": 96,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_demo": false,
+      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
+    },
+    {
       "id": "71e51b9ee3f6354e",
       "company_id": "fujian-faratronic-com",
       "company": "法拉电子",
@@ -38306,36 +38051,6 @@
       ],
       "match_score": 96,
       "first_seen": "2026-08-29",
-      "last_seen": "2026-12-25",
-      "is_demo": false,
-      "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
-    },
-    {
-      "id": "b38b61a2542188fe",
-      "company_id": "fujian-faratronic-com",
-      "company": "法拉电子",
-      "category": "福建本地",
-      "title": "官网招聘相关入口",
-      "recruit_type": "2027届校招/实习监控",
-      "city": [
-        "漳州",
-        "福州",
-        "宁德"
-      ],
-      "roles": [
-        "数字化岗",
-        "数据分析",
-        "AI/算法"
-      ],
-      "status": "待官网确认",
-      "deadline": "",
-      "url": "https://www.faratronic.com/news_detail/31.html",
-      "source_type": "official",
-      "matched_keywords": [
-        "AI"
-      ],
-      "match_score": 96,
-      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25",
       "is_demo": false,
       "note": "从官网公开页面链接中匹配到校招/实习相关关键词。"
